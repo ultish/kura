@@ -5,7 +5,7 @@ data
 *.tsbuildinfo
 .DS_Store
 fixtures/private
-fixtures/Tax2425Kozue.xlsx
+fixtures/*.xlsx
 docs/
 apps/web/dist
 apps/api/dist

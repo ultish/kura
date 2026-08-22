@@ -1,6 +1,6 @@
 # Agent guide — Kura
 
-Local AU sole-trader tax pack (Kozue / Space Dogs). Clone of the Risu stack, not a Risu feature.
+Local AU sole-trader tax pack. Clone of the Risu stack, not a Risu feature.
 
 ## Snapshot
 
@@ -15,7 +15,7 @@ Local AU sole-trader tax pack (Kozue / Space Dogs). Clone of the Risu stack, not
 3. Prorate occupancy/running bills whose period crosses 1 Jul / 30 Jun. Loan interest and internet months are already in-year.
 4. Origin amount is **Your total for this bill**, not Amount due.
 5. Jason OC adjustments belong to their own From/To — do not fold them into a later half.
-6. Do not commit real PDFs or `fixtures/Tax2425Kozue.xlsx`. Tests read `/Users/jxhui/Documents/tax` when present and skip otherwise.
+6. Do not commit real PDFs or last year’s spreadsheet. Tests read `/Users/jxhui/Documents/tax` when present and skip otherwise.
 
 ## Layouts
 
