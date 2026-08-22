@@ -1,0 +1,18 @@
+# Kura — single API container serves JSON + built web UI.
+# SQLite persists on the host at KURA_DB_DIR (defaults to ./data).
+#
+#   docker compose up --build
+#   open http://localhost:8787
+services:
+  api:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      KURA_DB_PATH: /data/kura.db
+      PORT: "8787"
+      HOST: "0.0.0.0"
+      SERVE_WEB: "1"
+      NODE_ENV: production
+    volumes:
+      - ${KURA_DB_DIR:-./data}:/data
