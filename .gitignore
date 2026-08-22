@@ -6,6 +6,7 @@ data
 .DS_Store
 fixtures/private
 fixtures/Tax2425Kozue.xlsx
+docs/
 apps/web/dist
 apps/api/dist
 packages/core/dist
