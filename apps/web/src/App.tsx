@@ -136,7 +136,10 @@ export default function App() {
       <main className="page">
         <header className="hero">
           <div>
-            <h1>House pack for the accountant</h1>
+            <div className="brand">
+              <img src="/kura-icon.png" alt="" width={56} height={56} />
+              <h1>House pack for the accountant</h1>
+            </div>
             <p className="lede">
               Drop Origin, Yarra Valley, Bank of Melbourne, Boroondara and
               Jason notices. Internet is typed. One room percentage on the

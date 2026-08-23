@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/kura-icon.png" alt="Kura" width="128" height="128" />
+</p>
+
 # Kura
 
 Local tax pack for sole-trader year. Drop household PDFs and a myDeductions CSV, review the FY-prorated rows, export the four-tab workbook the accountant already knows.

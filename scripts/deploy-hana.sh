@@ -118,7 +118,7 @@ Network=host
 Volume=${DATA}:/data:Z
 Environment=KURA_DB_PATH=/data/kura.db
 Environment=PORT=${PORT}
-Environment=HOST=127.0.0.1
+Environment=HOST=0.0.0.0
 Environment=SERVE_WEB=1
 Environment=NODE_ENV=production
 Environment=WEB_DIST_PATH=/app/apps/web/dist
@@ -173,16 +173,15 @@ if [[ "$linger" != "yes" ]]; then
 fi
 
 echo
-echo "Listening on 127.0.0.1:${PORT}  (Caddy public URL http://kura.hana-server/)"
+echo "LAN:       http://kura.hana-server/   (Caddy :80)"
+echo "Tailscale: http://hana-server.taile9bee4.ts.net:${PORT}/"
 echo "SQLite: ${DATA}/kura.db"
 echo
-echo "Still needs sudo on hana:"
-echo "  add to /etc/caddy/Caddyfile:"
-echo "    http://kura.hana-server { reverse_proxy 127.0.0.1:${PORT} }"
-echo "  sudo systemctl reload caddy"
-echo "  add a link in /var/www/hana/index.html"
+echo "UFW Tailscale only (not LAN, not Anywhere):"
+echo "  sudo ufw allow from 100.64.0.0/10 to any port ${PORT} proto tcp comment 'kura tailscale'"
+echo "Caddy: http://kura.hana-server { reverse_proxy 127.0.0.1:${PORT} }"
+echo "Index: /var/www/hana/index.html"
 echo "Mac /etc/hosts: 192.168.50.92 … kura.hana-server"
-echo "Do not open ${PORT} in UFW."
 REMOTE
 
 echo "==> backup timer (hana -> this Mac)"
