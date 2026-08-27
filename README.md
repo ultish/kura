@@ -44,16 +44,16 @@ Runbook: [docs/hana-server.md](docs/hana-server.md). Agent procedure: `/hana-dep
 
 | Source | Layout |
 |---|---|
-| Origin electricity | `Your total for this bill` + first billing period, prorated to FY |
-| Origin hot water | Same (sheet calls this Gas) |
-| Yarra Valley Water **statement of transactions** | Quarterly clusters, prorated on the usage period |
-| Bank of Melbourne home loan | `INTEREST` debit lines in the FY |
-| City of Boroondara rates notice | Annual levy (no proration) |
-| Jason Commercial OC fee notice | Maintenance + fee (+ adjustments) per From/To, prorated |
+| Electricity retailer bill | `Your total for this bill` + first billing period, prorated to FY |
+| Hot water bill | Same (sheet calls this Gas) |
+| Water utility **statement of transactions** | Quarterly clusters, prorated on the usage period |
+| Home loan statement | `INTEREST` debit lines in the FY |
+| Council rates notice | Annual levy (no proration) |
+| Owners corporation / body corp fee notice | Maintenance + fee (+ adjustments) per From/To, prorated |
 | ATO myDeductions CSV | Business rows in the FY |
-| Aussie Broadband | Typed 12 months, default $95 |
+| Internet provider | Typed 12 months, default amount |
 
-House % = room m² / apartment m² (default 9.455 / 90). Applied to occupancy + running totals only.
+House % = room m² / apartment m² (configurable). Applied to occupancy + running totals only.
 
 ## Export
 
