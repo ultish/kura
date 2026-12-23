@@ -24,22 +24,6 @@ pnpm dev
 
 SQLite: `data/kura.db` (gitignored). **Backup DB** / **Restore DB** on the Business panel download and replace that file (WAL-checkpointed; restore keeps a `.pre-restore-*.bak` next to it).
 
-## hana-server (Podman + Caddy)
-
-Same pattern as Risu / crypto-tax. Kura is **localhost :8789**, public URL **http://kura.hana-server/**.
-
-```bash
-./scripts/deploy-hana.sh
-```
-
-| | |
-|---|---|
-| App | http://kura.hana-server/ |
-| Live sqlite | `~/kura-data/kura.db` on hana |
-| Daily snapshots | `~/kura-backups` → `~/Documents/tax/kura-backups` (~01:00 UTC) |
-
-Runbook: [docs/hana-server.md](docs/hana-server.md). Agent procedure: `/hana-deploy`.
-
 ## What it reads
 
 | Source | Layout |
